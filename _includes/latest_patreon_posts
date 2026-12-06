@@ -1,22 +1,18 @@
 <table>
 
-{% include news_post title="Air-nitro: a new track item" link="https://members.supertuxkart.net/posts/air-nitro-new-175659782" date="2026-11-23" image="assets/blog/Nitro_air_thumb.jpg"
-%}
+{% include news_post title="Safety with style" link="https://members.supertuxkart.net/posts/safety-with-177460938" date="2026-12-06" image="assets/blog/fabulousLasDunas3_thumb.jpg" %}
+
+{% include news_post title="A 12% performance boost" link="https://members.supertuxkart.net/posts/12-performance-177077936" date="2026-12-02" image="assets/blog/BlurPerformance_thumb.jpg" %}
+
+{% include news_post title="A new crab for Gran Paradiso" link="https://members.supertuxkart.net/posts/new-crab-for-176484347" date="2026-11-26" image="assets/blog/greaterGranParadiso2_thumb.jpg" %}
+
+{% include news_post title="Air-nitro: a new track item" link="https://members.supertuxkart.net/posts/air-nitro-new-175659782" date="2026-11-23" image="assets/blog/Nitro_air_thumb.jpg" %}
 
 {% include news_post title="A nice new ramp" link="https://https://members.supertuxkart.net/posts/nice-new-ramp-175663922" date="2026-11-20" image="assets/blog/renovatingRavenbridge4_thumb.jpg" %} 
 
 {% include news_post title="Uphill curve" link="https://members.supertuxkart.net/posts/uphill-curve-175540202" date="2026-11-16" image="assets/blog/cropChangesCornfield4_thumb.jpg" %}
 
 {% include news_post title="Installing new plumbing" link="https://members.supertuxkart.net/posts/installing-new-175260578" date="2026-11-13" image="assets/blog/renovatingRavenbridge3_thumb.jpg" %}
-
-{% include news_post title="Simple yet challenging" link="https://members.supertuxkart.net/posts/simple-yet-175059664" date="2026-11-11" image="assets/blog/fabulousLasDunas2_thumb.jpg" %}
-
-{% include news_post title="240 frames per second" link="https://members.supertuxkart.net/posts/240-frames-per-174867737" date="2026-11-09" image="assets/blog/240fps_thumb.jpg" %}
-
-{% include news_post title="The genesis of Las Dunas Circuit" link="https://members.supertuxkart.net/posts/genesis-of-las-174497473" date="2026-11-05" image="assets/blog/fabulousLasDunas1_thumb.jpg" %}
-
-{% include news_post title="Dirt in the swamp" link="https://members.supertuxkart.net/posts/dirt-in-swamp-172491792" date="2026-11-02" image="assets/blog/renovatingRavenbridge2_thumb.jpg" %}
-
 
 </table>
 
