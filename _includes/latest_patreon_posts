@@ -1,5 +1,7 @@
 <table>
 
+{% include news_post title="An update on SuperTuxKart's fundraiser" link="https://members.supertuxkart.net/posts/update-on-177848747" date="2026-12-10" image="assets/blog/fundraiserUpdate_thumb.jpg" %}
+
 {% include news_post title="Safety with style" link="https://members.supertuxkart.net/posts/safety-with-177460938" date="2026-12-06" image="assets/blog/fabulousLasDunas3_thumb.jpg" %}
 
 {% include news_post title="A 12% performance boost" link="https://members.supertuxkart.net/posts/12-performance-177077936" date="2026-12-02" image="assets/blog/BlurPerformance_thumb.jpg" %}
@@ -11,8 +13,6 @@
 {% include news_post title="A nice new ramp" link="https://https://members.supertuxkart.net/posts/nice-new-ramp-175663922" date="2026-11-20" image="assets/blog/renovatingRavenbridge4_thumb.jpg" %} 
 
 {% include news_post title="Uphill curve" link="https://members.supertuxkart.net/posts/uphill-curve-175540202" date="2026-11-16" image="assets/blog/cropChangesCornfield4_thumb.jpg" %}
-
-{% include news_post title="Installing new plumbing" link="https://members.supertuxkart.net/posts/installing-new-175260578" date="2026-11-13" image="assets/blog/renovatingRavenbridge3_thumb.jpg" %}
 
 </table>
 

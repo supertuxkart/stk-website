@@ -1,4 +1,20 @@
  {% blog_article
+An update on SuperTuxKart's fundraiser
+
+How is the fundraiser we launched to help fund work on restoring STK Online going? What is the progress on restoring the full online services? That's what we look at [in this blog post](https://blog.supertuxkart.net/2026/12/an-update-on-supertuxkarts-fundraiser.html).
+
+Join the fundraiser at [fund.supertuxkart.net](https://fund.supertuxkart.net).
+
+You can also get a recap' of the situation in our video:
+
+<div style="text-align: center; max-width: 100%;">
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/HXlGnZoiAgQ" title="A fundraiser for SuperTuxKart Online" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="max-width: 640px;"></iframe>
+</div>
+
+December 10, 2026 by SuperTuxKart Team
+%}
+
+ {% blog_article
 SuperTuxKart Online has gone dark
 
 We were forced to take the addons website offline due to security risks. Work is ongoing on a rewrite, and we need your support.

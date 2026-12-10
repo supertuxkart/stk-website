@@ -69,7 +69,7 @@ title: Donate
 {%translate "Patreon supporters at the 'Give Tux a nitro boost' tier or higher get their name on this page as a thank you.","Donate page"%}
 
 <p class="top-supporter">Axovoxel</p>
-<ul class="major-supporters"><li><span class="name">supercarlos64</span></li><li><span class="name">Pat Nafarrete</span></li></ul>
+<ul class="major-supporters"><li><span class="name">supercarlos64</span></li><li><span class="name">Pat Nafarrete</span></li><li><span class="name">Séb</span></li></ul>
 
 {% capture gift_package_heading -%}
 {%translate "Gift Package","Section title in the Donate page"%}
