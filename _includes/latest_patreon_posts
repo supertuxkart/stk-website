@@ -1,4 +1,7 @@
 <table>
+{% include news_post title="Designing tracks without taking shortcuts" link="https://members.supertuxkart.net/posts/designing-tracks-177372573" date="2026-12-18" image="assets/blog/fabulousLasDunas4_thumb.jpg" %}
+
+{% include news_post title="A small step for Tux" link="https://members.supertuxkart.net/posts/small-step-for-178160609" date="2026-12-13" image="assets/blog/spaceStation1_thumb.jpg" %}
 
 {% include news_post title="An update on SuperTuxKart's fundraiser" link="https://members.supertuxkart.net/posts/update-on-177848747" date="2026-12-10" image="assets/blog/fundraiserUpdate_thumb.jpg" %}
 
@@ -9,10 +12,6 @@
 {% include news_post title="A new crab for Gran Paradiso" link="https://members.supertuxkart.net/posts/new-crab-for-176484347" date="2026-11-26" image="assets/blog/greaterGranParadiso2_thumb.jpg" %}
 
 {% include news_post title="Air-nitro: a new track item" link="https://members.supertuxkart.net/posts/air-nitro-new-175659782" date="2026-11-23" image="assets/blog/Nitro_air_thumb.jpg" %}
-
-{% include news_post title="A nice new ramp" link="https://https://members.supertuxkart.net/posts/nice-new-ramp-175663922" date="2026-11-20" image="assets/blog/renovatingRavenbridge4_thumb.jpg" %} 
-
-{% include news_post title="Uphill curve" link="https://members.supertuxkart.net/posts/uphill-curve-175540202" date="2026-11-16" image="assets/blog/cropChangesCornfield4_thumb.jpg" %}
 
 </table>
 
